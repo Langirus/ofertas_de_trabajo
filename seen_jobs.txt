@@ -1,7 +1,3 @@
-https://portal.chiletrabajos.cl/empresa/gep/trabajo/desarrollador-a-web-junior-req-500-3916852
-https://portal.chiletrabajos.cl/empresa/gep/trabajo/desarrollador-web-junior-req-510-3916848
-https://portal.chiletrabajos.cl/empresa/grafton/trabajo/consultor-de-proyectos-ti-junior-3848681
-https://portal.chiletrabajos.cl/empresa/haibusolutions/trabajo/desarrollador-junior-integraciones-con-jira-3911018
 https://portal.chiletrabajos.cl/empresa/icetel/trabajo/santiago-ingeniero-junior-3208128
 https://portal.chiletrabajos.cl/empresa/kibernumchile/trabajo/administrador-de-redes-y-soporte-junior-3471817
 https://portal.chiletrabajos.cl/empresa/kibernumchile/trabajo/analista-de-datos-junior-3831868
@@ -527,6 +523,7 @@ https://www.chiletrabajos.cl/trabajo/auxiliares-de-aseo-ftr-3848268
 https://www.chiletrabajos.cl/trabajo/auxiliares-de-aseo-l-s-3928133
 https://www.chiletrabajos.cl/trabajo/auxiliares-de-aseo-maipu-3932251
 https://www.chiletrabajos.cl/trabajo/auxiliares-de-aseo-rancagua-3876742
+https://www.chiletrabajos.cl/trabajo/auxiliares-de-aseo-santiago-3940608
 https://www.chiletrabajos.cl/trabajo/auxiliares-de-aseo-tarde-santiago-centro-3929426
 https://www.chiletrabajos.cl/trabajo/auxiliares-de-aseo-turno-tarde-3887160
 https://www.chiletrabajos.cl/trabajo/auxiliares-de-limpieza-3887274
@@ -777,6 +774,7 @@ https://www.chiletrabajos.cl/trabajo/tecnico-electronico-instrumentista-3877346
 https://www.chiletrabajos.cl/trabajo/tecnico-electronico-instrumentista-faena-minera-turno-7x7-3882385
 https://www.chiletrabajos.cl/trabajo/tecnico-electronico-instrumentista-junior-3788186
 https://www.chiletrabajos.cl/trabajo/tecnico-en-aire-acondicionado-3319704
+https://www.chiletrabajos.cl/trabajo/tecnico-en-aire-acondicionado-oferta-laboral-3940611
 https://www.chiletrabajos.cl/trabajo/tecnico-en-automatizacion-electronico-o-similar-3549704
 https://www.chiletrabajos.cl/trabajo/tecnico-en-automatizacion-y-control-3919824
 https://www.chiletrabajos.cl/trabajo/tecnico-en-climatizacion-3848163
@@ -817,6 +815,7 @@ https://www.chiletrabajos.cl/trabajo/tecnico-sec-calefont-honorarios-3857699
 https://www.chiletrabajos.cl/trabajo/tecnico-soporte-informatico-en-terreno-iv-region-ovalle-3839770
 https://www.chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-antofagasta-3901393
 https://www.chiletrabajos.cl/trabajo/tecnico-terreno-en-mantenimiento-3872412
+https://www.chiletrabajos.cl/trabajo/tecnico-terreno-mantencion-infraestructura-3940633
 https://www.chiletrabajos.cl/trabajo/tecnico-trainee-prevencion-de-riesgos-3843652
 https://www.chiletrabajos.cl/trabajo/tecnicos-de-soporte-ti-distintas-regiones-de-chile-3887194
 https://www.chiletrabajos.cl/trabajo/tecnicos-electricos-con-licencia-de-conducir-clase-b-3850802
@@ -1541,6 +1540,7 @@ infraestructurainversionespractica|principal
 infraestructuraitjuniorterreno|ssioutsourcing
 infraestructurajuniorsantiagosoporte|portal
 infraestructurajuniorsoporteti|experis
+infraestructuramantenciontecnicoterreno|chiletrabajos
 infraestructurapracticaprofesionalrenovable|copec
 infraestructurapracticaprofesional|principal
 infraestructurasoporte|na

@@ -1,6 +1,3 @@
-https://portal.chiletrabajos.cl/empresa/kibernumchile/trabajo/analista-qa-agil-junior-2937881
-https://portal.chiletrabajos.cl/empresa/kibernumchile/trabajo/data-analyst-junior-3334986
-https://portal.chiletrabajos.cl/empresa/kibernumchile/trabajo/desarrollador-a-react-native-junior-3869733
 https://portal.chiletrabajos.cl/empresa/kibernumchile/trabajo/desarrollador-net-core-angular-junior-3480454
 https://portal.chiletrabajos.cl/empresa/kibernumchile/trabajo/lider-de-proyecto-ti-junior-3809354
 https://portal.chiletrabajos.cl/empresa/perceptual/trabajo/mj-ingeniero-en-infraesctructura-y-ciberseguridad-junior-3822603
@@ -198,6 +195,7 @@ https://weworkremotely.com/remote-jobs/reddit-analytics-engineer
 https://weworkremotely.com/remote-jobs/reddit-backend-engineer-iam
 https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads
 https://weworkremotely.com/remote-jobs/reveleer-full-stack-ai-engineer
+https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting
 https://weworkremotely.com/remote-jobs/sigma-software-data-engineer-interior-design
 https://weworkremotely.com/remote-jobs/solar-secure-solutions-web-development-intern
 https://weworkremotely.com/remote-jobs/speechify-software-engineer-ios-core-product
@@ -838,6 +836,7 @@ https://www.getonbrd.com/jobs/ai-automation-engineer-manukora-remote
 https://www.getonbrd.com/jobs/ai-automation-qa-engineer-tcit-santiago-08ec
 https://www.getonbrd.com/jobs/ai-backend-engineer-improving-remote
 https://www.getonbrd.com/jobs/ai-engineering-intern-puente-talent-partners-remote
+https://www.getonbrd.com/jobs/ai-product-engineer-forward-deployed-engineer-nine-67-remote-6db0
 https://www.getonbrd.com/jobs/ai-qa-engineer-tcit-santiago
 https://www.getonbrd.com/jobs/alumno-en-practica-ing-informatica-area-observabilidad-bice-vida-santiago
 https://www.getonbrd.com/jobs/analista-bi-power-bi-sql-coderslab-io-santiago
@@ -1006,6 +1005,7 @@ https://www.getonbrd.com/jobs/ingeniero-de-datos-martinexsa-ciudad-de-guatemala
 https://www.getonbrd.com/jobs/ingeniero-de-datos-senior-foris-ai-remote
 https://www.getonbrd.com/jobs/ingeniero-de-datos-y-analitica-agencia-de-aduanas-felipe-serrano-santiago
 https://www.getonbrd.com/jobs/ingeniero-de-estudios-actuariales-bnp-paribas-cardif-santiago
+https://www.getonbrd.com/jobs/ingeniero-de-estudios-actuariales-bnp-paribas-cardif-santiago-88d4
 https://www.getonbrd.com/jobs/ingeniero-de-infraestructura-cloud-azure-bc-tecnologia-santiago
 https://www.getonbrd.com/jobs/ingeniero-de-infraestructura-y-soporte-ti-apex-group-chile-santiago
 https://www.getonbrd.com/jobs/ingeniero-de-procesos-ti-datasur-santiago

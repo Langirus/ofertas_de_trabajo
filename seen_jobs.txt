@@ -1,7 +1,3 @@
-https://pr.linkedin.com/jobs/view/junior-software-developer-remote-at-hire-feed-4434270849
-https://pr.linkedin.com/jobs/view/junior-software-developer-remote-at-hire-feed-4436937720
-https://pr.linkedin.com/jobs/view/junior-software-developer-remote-at-hire-feed-4440542425
-https://pr.linkedin.com/jobs/view/junior-software-developer-remote-at-hire-feed-4440965397
 https://pr.linkedin.com/jobs/view/machine-learning-engineer-remote-at-hire-feed-4414602125
 https://py.linkedin.com/jobs/view/ai-engineer-remote-asuncion-at-blacksmith-agency-4480849554
 https://py.linkedin.com/jobs/view/ai-integration-engineer-remote-encarnacion-at-blacksmith-agency-4498911893
@@ -146,6 +142,7 @@ https://weworkremotely.com/remote-jobs/dropbox-backend-product-software-engineer
 https://weworkremotely.com/remote-jobs/european-dynamics-devops-engineer
 https://weworkremotely.com/remote-jobs/expel-managed-siem-detection-engineer
 https://weworkremotely.com/remote-jobs/fairgambling-blockchain-engineer-researcher
+https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii
 https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-knowledge-graph
 https://weworkremotely.com/remote-jobs/glean-application-security-engineer
 https://weworkremotely.com/remote-jobs/hex-technologies-cloud-security-engineer
@@ -516,6 +513,7 @@ https://www.chiletrabajos.cl/trabajo/ayudante-con-o-sin-experiencia-para-el-area
 https://www.chiletrabajos.cl/trabajo/ayudante-tecnico-climatizacion-faena-minera-ii-region-3855909
 https://www.chiletrabajos.cl/trabajo/bodeguero-junior-la-granja-santiago-3827326
 https://www.chiletrabajos.cl/trabajo/buscamos-2-practicantes-de-desarrollo-saas-3871752
+https://www.chiletrabajos.cl/trabajo/buscamos-desarrollador-de-software-junior-3942003
 https://www.chiletrabajos.cl/trabajo/castro-chiloe-se-necesita-asistente-dental-tens-con-experiencia-dental-3848478
 https://www.chiletrabajos.cl/trabajo/chaiten-tecnicos-en-telecomunicaciones-3845888
 https://www.chiletrabajos.cl/trabajo/chofer-auxiliar-3836856
@@ -589,6 +587,7 @@ https://www.chiletrabajos.cl/trabajo/ingeniero-a-junior-de-ciberseguridad-393200
 https://www.chiletrabajos.cl/trabajo/ingeniero-a-o-tecnico-a-electronico-a-automatizacion-e-iot-3845391
 https://www.chiletrabajos.cl/trabajo/ingeniero-a-sre-ssr-nivel-ingles-avanzado-3823795
 https://www.chiletrabajos.cl/trabajo/ingeniero-b-mov-tierras-obras-civiles-estructuras-3936493
+https://www.chiletrabajos.cl/trabajo/ingeniero-c-jr-3942826
 https://www.chiletrabajos.cl/trabajo/ingeniero-certificado-nfpa-proyectos-de-sistemas-de-incendio-3826055
 https://www.chiletrabajos.cl/trabajo/ingeniero-ciberseguridad-junior-contrato-indefinido-3836841
 https://www.chiletrabajos.cl/trabajo/ingeniero-constructor-residente-region-araucania-2077316
@@ -920,6 +919,7 @@ https://www.getonbrd.com/jobs/data-engineer-zaelot-remote
 https://www.getonbrd.com/jobs/data-platform-engineer-data-quality-ai-workflows-tritone-analytics-inc-remote
 https://www.getonbrd.com/jobs/data-scientist-unholster-santiago
 https://www.getonbrd.com/jobs/desarrollador-a-backend-y-cloud-agilistik-santiago
+https://www.getonbrd.com/jobs/desarrollador-a-full-stack-boosmap-ciudad-de-mexico
 https://www.getonbrd.com/jobs/desarrollador-a-full-stack-java-react-bc-tecnologia-santiago
 https://www.getonbrd.com/jobs/desarrollador-a-full-stack-manosya-chile-santiago
 https://www.getonbrd.com/jobs/desarrollador-a-full-stack-node-angular-bc-tecnologia-remote

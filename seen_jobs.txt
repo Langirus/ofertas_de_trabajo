@@ -1,9 +1,3 @@
-https://py.linkedin.com/jobs/view/applied-ai-engineer-remote-asuncion-at-blacksmith-agency-4485992649
-https://py.linkedin.com/jobs/view/full-stack-ai-engineer-remote-work-at-bairesdev-4471908565
-https://py.linkedin.com/jobs/view/python-ai-engineer-remote-work-at-techjobsdata-4461686803
-https://remoteOK.com/remote-jobs/remote-analista-pleno-de-negocios-offshore-c6-bank-1131925
-https://remoteOK.com/remote-jobs/remote-analytics-engineer-civitech-1131512
-https://remoteOK.com/remote-jobs/remote-applied-ai-engineer-bjak-1132964
 https://remoteOK.com/remote-jobs/remote-applied-ai-engineer-europe-amigo-1131296
 https://remoteOK.com/remote-jobs/remote-associate-forward-deployed-engineer-symmetry-systems-1130994
 https://remoteOK.com/remote-jobs/remote-big-data-engineer-oowlish-technology-1130275
@@ -655,6 +649,7 @@ https://www.chiletrabajos.cl/trabajo/it-junior-3839667
 https://www.chiletrabajos.cl/trabajo/it-junior-sierra-gorda-antofagasta-3839667
 https://www.chiletrabajos.cl/trabajo/jardin-infantil-en-nunoa-necesita-tecnico-en-parvulos-3943089
 https://www.chiletrabajos.cl/trabajo/junior-administrativo-3812088
+https://www.chiletrabajos.cl/trabajo/junior-administrativo-de-gerencia-las-condes-3946848
 https://www.chiletrabajos.cl/trabajo/junior-administrativo-media-jornada-3916024
 https://www.chiletrabajos.cl/trabajo/junior-ayudante-general-auxiliar-mantencion-asistente-casa-hogar-3900558
 https://www.chiletrabajos.cl/trabajo/junior-buyer-new-business-specialist-chile-peru-3879619
@@ -863,6 +858,7 @@ https://www.getonbrd.com/jobs/analista-qa-senior-factor-it-remote
 https://www.getonbrd.com/jobs/analista-qa-sr-coderslab-io-santiago-5768
 https://www.getonbrd.com/jobs/analista-qa-sr-coderslab-io-santiago-d8e6
 https://www.getonbrd.com/jobs/analista-qa-usercode-spa-santiago
+https://www.getonbrd.com/jobs/analista-ti-desarrollo-web-lisit-rancagua
 https://www.getonbrd.com/jobs/analytics-engineer-jr-galilei-remote
 https://www.getonbrd.com/jobs/automation-engineer-hibrido-3x2-las-condes-prontopaga-santiago
 https://www.getonbrd.com/jobs/back-end-developer-hivetire-by-hivesystems-remote-e506
@@ -905,6 +901,7 @@ https://www.getonbrd.com/jobs/data-engineer-factor-it-remote-33e7
 https://www.getonbrd.com/jobs/data-engineer-financia-capital-santiago-46b9
 https://www.getonbrd.com/jobs/data-engineer-gcp-coderslab-io-remote
 https://www.getonbrd.com/jobs/data-engineer-gcp-plataforma-de-datos-bc-tecnologia-santiago
+https://www.getonbrd.com/jobs/data-engineer-gcp-sap-bc-tecnologia-santiago
 https://www.getonbrd.com/jobs/data-engineer-gcp-ssr-coderslab-io-santiago
 https://www.getonbrd.com/jobs/data-engineer-gcp-ssr-tcit-santiago
 https://www.getonbrd.com/jobs/data-engineer-gcp-tcit-santiago
@@ -981,6 +978,7 @@ https://www.getonbrd.com/jobs/ingeniero-a-de-software-next-js-python-witi-santia
 https://www.getonbrd.com/jobs/ingeniero-a-desarrollo-y-calidad-nncc-agrosuper-rancagua
 https://www.getonbrd.com/jobs/ingeniero-a-devops-direccion-chilecompra-santiago-a4a3
 https://www.getonbrd.com/jobs/ingeniero-a-devops-plataforma-de-datos-aws-witi-santiago
+https://www.getonbrd.com/jobs/ingeniero-a-devops-postgresql-y-monitoreo-lisit-santiago
 https://www.getonbrd.com/jobs/ingeniero-a-operacional-del2-agilistik-santiago
 https://www.getonbrd.com/jobs/ingeniero-a-operaciones-ti-dalca-s-a-santiago
 https://www.getonbrd.com/jobs/ingeniero-a-productos-digitales-agrosuper-rancagua
@@ -1030,6 +1028,7 @@ https://www.getonbrd.com/jobs/practicante-data-scientist-unholster-santiago
 https://www.getonbrd.com/jobs/practicante-de-telecomunicaciones-zerviz-technologies-santiago
 https://www.getonbrd.com/jobs/pro-c-developer-factor-it-remote
 https://www.getonbrd.com/jobs/product-builder-comunidadfeliz-remote
+https://www.getonbrd.com/jobs/programa-trainee-data-ia-en-customer-success-iconstruye-santiago
 https://www.getonbrd.com/jobs/programa-trainee-platform-engineering-developer-iconstruye-santiago-3200
 https://www.getonbrd.com/jobs/prompt-engineer-42labs-santiago
 https://www.getonbrd.com/jobs/python-engineer-ml-infrastructure-improving-remote
@@ -1859,6 +1858,7 @@ monitoreosoportetecnicotelecomunicaciones|sgs
 monitoreotecnicoti|computrabajo
 navieroshippingtrainee|ultranav
 negociospracticanteprocesos|nttdata
+nivelpolifuncionalsoportetecnicotenienteterreno|accenture
 nivelpracticantesoporteti|maserrzuriz
 nivelpresencialsoportetecnico|ada4solutionsheadhunting
 nivelservicesoporteti|chiletrabajos

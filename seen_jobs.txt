@@ -1,8 +1,3 @@
-https://remoteOK.com/remote-jobs/remote-data-analyst-stior-1132903
-https://remoteOK.com/remote-jobs/remote-data-analyst-world-golf-tour-wgt-1130952
-https://remoteOK.com/remote-jobs/remote-data-engineer-pivotal-health-1131305
-https://remoteOK.com/remote-jobs/remote-data-engineer-revenue-platform-spotify-1128972
-https://remoteOK.com/remote-jobs/remote-data-engineering-intern-refinedscience-1129807
 https://remoteOK.com/remote-jobs/remote-data-engineers-ey-1134306
 https://remoteOK.com/remote-jobs/remote-data-governance-engineer-chime-financial-inc-1131365
 https://remoteOK.com/remote-jobs/remote-data-processing-specialist-intetics-1133215
@@ -92,6 +87,7 @@ https://weworkremotely.com/remote-jobs/ahu-technologies-sdet-automated-qa-engine
 https://weworkremotely.com/remote-jobs/airbnb-operations-engineer-biztech
 https://weworkremotely.com/remote-jobs/aliqan-technologies-site-reliability-engineer
 https://weworkremotely.com/remote-jobs/appetiser-junior-full-stack-developer-laravel-and-vuejs
+https://weworkremotely.com/remote-jobs/armada-ai-factory-customer-engineer
 https://weworkremotely.com/remote-jobs/askable-software-engineer-ai-coding-tasks-contract
 https://weworkremotely.com/remote-jobs/azumo-data-engineer-databricks-aws-gaming-liveops-latin-america
 https://weworkremotely.com/remote-jobs/azumo-data-engineer-latin-america
@@ -838,6 +834,7 @@ https://www.getonbrd.com/jobs/analista-de-soporte-sap-basis-junior-factor-it-med
 https://www.getonbrd.com/jobs/analista-de-soporte-tecnico-grupo-mariposa-ciudad-de-guatemala-santiago-quito-bogota-buenos-aires-lima-ddd4
 https://www.getonbrd.com/jobs/analista-desarrollador-cobol-bc-tecnologia-remote
 https://www.getonbrd.com/jobs/analista-digital-junior-icrossing-ciudad-de-mexico
+https://www.getonbrd.com/jobs/analista-funcional-qa-gatblac-remote-67ce
 https://www.getonbrd.com/jobs/analista-funcional-qa-hf-solutions-santiago
 https://www.getonbrd.com/jobs/analista-monitoreo-transaccional-junior-prontopaga-santiago
 https://www.getonbrd.com/jobs/analista-operacional-bc-tecnologia-santiago
@@ -942,6 +939,7 @@ https://www.getonbrd.com/jobs/developer-portugues-espanol-magnar-remote
 https://www.getonbrd.com/jobs/devops-engineer-e-commerce-interfell-remote
 https://www.getonbrd.com/jobs/devops-engineer-full-stack-developer-informat-s-a-santiago
 https://www.getonbrd.com/jobs/devops-engineer-gcp-xintec-santiago
+https://www.getonbrd.com/jobs/devops-engineer-improving-remote-95dc
 https://www.getonbrd.com/jobs/devops-engineer-zerviz-technologies-santiago
 https://www.getonbrd.com/jobs/devops-mlops-engineer-cloud-sre-sidis-ai-remote
 https://www.getonbrd.com/jobs/devops-platform-engineer-niuro-remote
@@ -1042,6 +1040,7 @@ https://www.getonbrd.com/jobs/qa-automation-engineer-interfell-remote-2ef9
 https://www.getonbrd.com/jobs/qa-automation-engineer-java-cbqa-solutions-remote
 https://www.getonbrd.com/jobs/qa-automation-engineer-lisit-santiago
 https://www.getonbrd.com/jobs/qa-automation-engineer-mobile-dynamic-devs-santiago
+https://www.getonbrd.com/jobs/qa-automation-engineer-playwright-typescript-witi-santiago-montevideo
 https://www.getonbrd.com/jobs/qa-automation-engineer-python-cbqa-solutions-remote
 https://www.getonbrd.com/jobs/qa-automation-engineer-witi-remote-eabe
 https://www.getonbrd.com/jobs/qa-automation-engineer-witi-santiago-ffa5
@@ -1926,6 +1925,7 @@ processingrocktrainee|sandvik
 produccionsupervisortrainee|empresasarizta
 productdataanalyst|remoteok
 professionalrecruiterremotetraineeworkyoung|bairesdev
+propuestastrainee|siemens
 providenciasoportetecnicoterreno|bctecnologa
 providenciasoporteti|werk
 proyectoredessoportetecnico|fondoesperanza

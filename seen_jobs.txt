@@ -1,8 +1,3 @@
-https://remoteOK.com/remote-jobs/remote-data-science-intern-pricing-analytics-gametime-united-1130279
-https://remoteOK.com/remote-jobs/remote-devops-engineer-infstones-1130436
-https://remoteOK.com/remote-jobs/remote-early-career-software-engineer-warfighter-systems-anduril-industries-1130565
-https://remoteOK.com/remote-jobs/remote-entry-level-administrative-professional-operations-amp-office-support-pulsemedia-apac-1131855
-https://remoteOK.com/remote-jobs/remote-entry-level-administrative-professional-pulsemedia-apac-1131847
 https://remoteOK.com/remote-jobs/remote-field-service-engineer-australia-dexory-1132467
 https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-agentic-platform-cohere-1131611
 https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-ai-inference-red-hat-inc-1129504
@@ -470,6 +465,7 @@ https://www.chiletrabajos.cl/trabajo/auxiliar-de-servicios-minera-escondida-3861
 https://www.chiletrabajos.cl/trabajo/auxiliar-de-servicios-punta-arenas-3866116
 https://www.chiletrabajos.cl/trabajo/auxiliar-de-transporte-y-pasteleria-3850502
 https://www.chiletrabajos.cl/trabajo/auxiliar-dietetica-3649443
+https://www.chiletrabajos.cl/trabajo/auxiliar-dietetica-con-experiencia-en-hospital-3649443
 https://www.chiletrabajos.cl/trabajo/auxiliar-estafeta-jornada-completa-para-un-cdc-las-concepcion-reg-bio-bio-3834864
 https://www.chiletrabajos.cl/trabajo/auxiliar-integral-aseo-y-mantencion-menor-3936609
 https://www.chiletrabajos.cl/trabajo/auxiliar-multifuncional-part-time-turno-tarde-3905088
@@ -671,6 +667,7 @@ https://www.chiletrabajos.cl/trabajo/practica-profesional-ingenieria-informatica
 https://www.chiletrabajos.cl/trabajo/practica-profesional-ingenieria-informatica-o-desarrollador-concepcion-3780377
 https://www.chiletrabajos.cl/trabajo/practica-profesional-prevencion-de-riesgos-3806090
 https://www.chiletrabajos.cl/trabajo/practica-profesional-tecnico-o-ingeniero-en-prevencion-de-riesgos-3861745
+https://www.chiletrabajos.cl/trabajo/practica-tecnico-electronico-3950449
 https://www.chiletrabajos.cl/trabajo/practica-tecnico-nivel-superior-en-administracion-de-empresas-3885964
 https://www.chiletrabajos.cl/trabajo/practica-turismo-valle-de-montanas-cabanas-cajon-del-maipo-3843672
 https://www.chiletrabajos.cl/trabajo/practicante-de-desarrollo-full-stack-3572160
@@ -801,6 +798,7 @@ https://www.chiletrabajos.cl/trabajo/vendedor-a-retail-en-joyeria-internacional-
 https://www.chiletrabajos.cl/trabajo/vendedor-a-tecnico-a-industrial-3873434
 https://www.chiletrabajos.cl/trabajo/vendedor-en-terreno-trainee-v-region-sin-experiencia-3931320
 https://www.chiletrabajos.cl/trabajo/vendedor-tecnico-con-experiencia-en-sistemas-contra-incendios-3922680
+https://www.chiletrabajos.cl/trabajo/vendedor-tecnico-de-proyectos-fotovoltaicos-3950258
 https://www.chiletrabajos.cl/trabajo/vendedor-tecnico-maquinaria-industria-de-alimentos-3898155
 https://www.chiletrabajos.cl/trabajo/vendedor-tecnico-trainee-v-region-sin-experiencia-3931320
 https://www.chiletrabajos.cl/trabajo/vendedora-sin-experiencia-3903441
@@ -852,6 +850,7 @@ https://www.getonbrd.com/jobs/analista-qa-senior-factor-it-remote
 https://www.getonbrd.com/jobs/analista-qa-sr-coderslab-io-santiago-5768
 https://www.getonbrd.com/jobs/analista-qa-sr-coderslab-io-santiago-d8e6
 https://www.getonbrd.com/jobs/analista-qa-usercode-spa-santiago
+https://www.getonbrd.com/jobs/analista-tecnico-funcional-oracle-cloud-erp-bc-tecnologia-lima-99e2
 https://www.getonbrd.com/jobs/analista-ti-desarrollo-web-lisit-rancagua
 https://www.getonbrd.com/jobs/analytics-engineer-jr-galilei-remote
 https://www.getonbrd.com/jobs/automation-engineer-hibrido-3x2-las-condes-prontopaga-santiago
@@ -1602,6 +1601,7 @@ ingenieromelipillaoficinaoperacionestecnicavialidad|sacyr
 ingenierometropolitanaminimoprevencionregion|chiletrabajos
 ingenieromigracionesprocesossql|sermaluc
 ingenierominaplanificacionrajo|fdaingenieros
+ingenierominaplanificacion|lundinminingcorporation
 ingenierominaprogramacion|codelcocorporacinnacionaldelcobrede
 ingenieromineroproyectoredes|chiletrabajos
 ingenierominerosoptimizacionprocesos|andritz

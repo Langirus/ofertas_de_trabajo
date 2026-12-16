@@ -1,6 +1,3 @@
-https://remoteOK.com/remote-jobs/remote-data-engineers-ey-1134306
-https://remoteOK.com/remote-jobs/remote-data-governance-engineer-chime-financial-inc-1131365
-https://remoteOK.com/remote-jobs/remote-data-processing-specialist-intetics-1133215
 https://remoteOK.com/remote-jobs/remote-data-processing-specialist-intetics-1133222
 https://remoteOK.com/remote-jobs/remote-data-science-intern-pricing-analytics-gametime-united-1130279
 https://remoteOK.com/remote-jobs/remote-devops-engineer-infstones-1130436
@@ -92,6 +89,7 @@ https://weworkremotely.com/remote-jobs/askable-software-engineer-ai-coding-tasks
 https://weworkremotely.com/remote-jobs/azumo-data-engineer-databricks-aws-gaming-liveops-latin-america
 https://weworkremotely.com/remote-jobs/azumo-data-engineer-latin-america
 https://weworkremotely.com/remote-jobs/azumo-java-engineer-latin-america
+https://weworkremotely.com/remote-jobs/backblaze-external-website-solutions-engineer
 https://weworkremotely.com/remote-jobs/binance-devops-engineer-futures
 https://weworkremotely.com/remote-jobs/bondex-fullstack-web3-engineer-solidity-rust-typescript
 https://weworkremotely.com/remote-jobs/bybit-animator-intern
@@ -547,6 +545,7 @@ https://www.chiletrabajos.cl/trabajo/informatico-junior-3608849
 https://www.chiletrabajos.cl/trabajo/informatico-junior-3903600
 https://www.chiletrabajos.cl/trabajo/ing-en-informatica-junior-1745433
 https://www.chiletrabajos.cl/trabajo/ingeniero-a-agronomo-a-encargado-a-de-operaciones-rancagua-region-o-higgins-3922730
+https://www.chiletrabajos.cl/trabajo/ingeniero-a-ambiental-aire-y-emisiones-presencial-santiago-13-meses-3949968
 https://www.chiletrabajos.cl/trabajo/ingeniero-a-de-ciberseguridad-junior-3842267
 https://www.chiletrabajos.cl/trabajo/ingeniero-a-de-ciberseguridad-junior-contrato-ind-3841944
 https://www.chiletrabajos.cl/trabajo/ingeniero-a-de-ciberseguridad-junior-contrato-indef-3839898
@@ -731,6 +730,7 @@ https://www.chiletrabajos.cl/trabajo/tecnico-de-soporte-al-usuario-3845376
 https://www.chiletrabajos.cl/trabajo/tecnico-de-soporte-de-impresoras-multimarca-3938760
 https://www.chiletrabajos.cl/trabajo/tecnico-de-soporte-junior-para-empresa-de-tecnologia-3935176
 https://www.chiletrabajos.cl/trabajo/tecnico-de-soporte-onsite-faena-minera-las-tortolas-turno-7x7-3867586
+https://www.chiletrabajos.cl/trabajo/tecnico-de-soporte-onsite-horario-administrativo-faena-minera-los-bronces-3948984
 https://www.chiletrabajos.cl/trabajo/tecnico-de-soporte-ti-3844969
 https://www.chiletrabajos.cl/trabajo/tecnico-de-terreno-mantenimiento-industrial-y-automatizacion-rancagua-3921169
 https://www.chiletrabajos.cl/trabajo/tecnico-dibujante-climatizacion-3732270

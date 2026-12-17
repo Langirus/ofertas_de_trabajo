@@ -1,9 +1,3 @@
-https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-devops-parloa-1130194
-https://remoteOK.com/remote-jobs/remote-fraud-waste-and-abuse-data-analyst-hhaexchange-1131012
-https://remoteOK.com/remote-jobs/remote-genai-security-engineer-point72-1130087
-https://remoteOK.com/remote-jobs/remote-graduate-business-operations-associate-bezos-ai-1134231
-https://remoteOK.com/remote-jobs/remote-gtm-automation-engineer-postscript-1130114
-https://remoteOK.com/remote-jobs/remote-jr-creative-strategist-trivium-group-1134870
 https://remoteOK.com/remote-jobs/remote-junior-data-analyst-caterpillar-inc-1134008
 https://remoteOK.com/remote-jobs/remote-junior-data-analyst-haystack-1133663
 https://remoteOK.com/remote-jobs/remote-junior-data-engineer-satelligence-1129831
@@ -72,6 +66,7 @@ https://ve.linkedin.com/jobs/view/machine-learning-engineer-remote-work-at-baire
 https://weworkremotely.com/remote-jobs/affirm-analytics-engineer-ii-full-stack-revenue-analytics
 https://weworkremotely.com/remote-jobs/ahu-technologies-data-analyst-curam
 https://weworkremotely.com/remote-jobs/ahu-technologies-sdet-automated-qa-engineer-seattle-wa
+https://weworkremotely.com/remote-jobs/airbnb-machine-learning-engineer-assistance-engineering
 https://weworkremotely.com/remote-jobs/airbnb-operations-engineer-biztech
 https://weworkremotely.com/remote-jobs/aliqan-technologies-site-reliability-engineer
 https://weworkremotely.com/remote-jobs/appetiser-junior-full-stack-developer-laravel-and-vuejs
@@ -754,6 +749,7 @@ https://www.chiletrabajos.cl/trabajo/tecnico-en-enfermeria-full-time-3864131
 https://www.chiletrabajos.cl/trabajo/tecnico-en-informatica-junior-3321116
 https://www.chiletrabajos.cl/trabajo/tecnico-en-mantenimiento-en-cortinas-electricas-de-retail-rm-3866954
 https://www.chiletrabajos.cl/trabajo/tecnico-en-mantenimiento-industrial-3860884
+https://www.chiletrabajos.cl/trabajo/tecnico-en-metalurgia-santiago-3951027
 https://www.chiletrabajos.cl/trabajo/tecnico-en-microinformatica-3853012
 https://www.chiletrabajos.cl/trabajo/tecnico-en-parvulos-media-jornada-pm-3848526
 https://www.chiletrabajos.cl/trabajo/tecnico-en-rehabilitacion-pdc-avir-san-bernardo-3873984
@@ -980,6 +976,7 @@ https://www.getonbrd.com/jobs/ingeniero-a-productos-digitales-agrosuper-rancagua
 https://www.getonbrd.com/jobs/ingeniero-a-qa-automation-leytonmedia-santiago
 https://www.getonbrd.com/jobs/ingeniero-a-qa-automatizacion-witi-remote
 https://www.getonbrd.com/jobs/ingeniero-a-qa-factor-it-santiago-b93e
+https://www.getonbrd.com/jobs/ingeniero-analitica-y-bi-u3-agrosuper-rancagua
 https://www.getonbrd.com/jobs/ingeniero-backend-java-y-node-js-agilistik-santiago
 https://www.getonbrd.com/jobs/ingeniero-cloud-devops-turno-fin-de-semana-interfell-remote
 https://www.getonbrd.com/jobs/ingeniero-cloud-gcp-tcit-santiago
@@ -1063,6 +1060,7 @@ https://www.getonbrd.com/jobs/semi-senior-full-stack-developer-agendapro-remote-
 https://www.getonbrd.com/jobs/senior-full-stack-ruby-on-rails-engineer-autoraptor-remote
 https://www.getonbrd.com/jobs/senior-php-developer-laravel-aws-improving-remote
 https://www.getonbrd.com/jobs/senior-site-reliability-engineer-sre-gcp-devsu-remote
+https://www.getonbrd.com/jobs/site-reliability-engineer-jr-grupo-mariposa-remote
 https://www.getonbrd.com/jobs/site-reliability-engineer-sre-bc-tecnologia-remote
 https://www.getonbrd.com/jobs/site-reliability-engineer-sre-secretaria-de-gobierno-digital-santiago
 https://www.getonbrd.com/jobs/snowflake-data-engineer-crest-it-resources-llc-remote
@@ -1641,6 +1639,7 @@ ingenieroprocesossistemas|salfarent
 ingenieroprocesostransformacion|bancobci
 ingenieroprocesos|acl
 ingenieroprocesos|alfredhknight
+ingenieroprocesos|amatime
 ingenieroprocesos|apiuxtech
 ingenieroprocesos|vigaflow
 ingenieroprocesos|witi
@@ -1848,6 +1847,7 @@ mesamonitoreonocoperadoressoporte|netmetrix
 mesapracticanteservicioti|nttdata
 mesnivelpudahuelsoportetecnico|acl
 mesproyectopudahuelredestecnico|acl
+metalurgiasantiagotecnico|chiletrabajos
 microinformaticaonsitesoporte|stefaninigroup
 microinformaticapostecnicoterreno|stefanini
 microinformaticapracticantetecnico|avalora

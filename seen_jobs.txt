@@ -1,6 +1,3 @@
-https://remoteOK.com/remote-jobs/remote-field-service-engineer-australia-dexory-1132467
-https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-agentic-platform-cohere-1131611
-https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-ai-inference-red-hat-inc-1129504
 https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-devops-parloa-1130194
 https://remoteOK.com/remote-jobs/remote-fraud-waste-and-abuse-data-analyst-hhaexchange-1131012
 https://remoteOK.com/remote-jobs/remote-genai-security-engineer-point72-1130087
@@ -667,6 +664,7 @@ https://www.chiletrabajos.cl/trabajo/practica-profesional-ingenieria-informatica
 https://www.chiletrabajos.cl/trabajo/practica-profesional-ingenieria-informatica-o-desarrollador-concepcion-3780377
 https://www.chiletrabajos.cl/trabajo/practica-profesional-prevencion-de-riesgos-3806090
 https://www.chiletrabajos.cl/trabajo/practica-profesional-tecnico-o-ingeniero-en-prevencion-de-riesgos-3861745
+https://www.chiletrabajos.cl/trabajo/practica-reclutamiento-y-seleccion-3946465
 https://www.chiletrabajos.cl/trabajo/practica-tecnico-electronico-3950449
 https://www.chiletrabajos.cl/trabajo/practica-tecnico-nivel-superior-en-administracion-de-empresas-3885964
 https://www.chiletrabajos.cl/trabajo/practica-turismo-valle-de-montanas-cabanas-cajon-del-maipo-3843672
@@ -766,6 +764,7 @@ https://www.chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-antofagasta-3
 https://www.chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-antofagasta-3875261
 https://www.chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-chillan-3875258
 https://www.chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-concepcion-3916312
+https://www.chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-concepcion-3950498
 https://www.chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-la-serena-3875259
 https://www.chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-rancagua-3875263
 https://www.chiletrabajos.cl/trabajo/tecnico-en-telecomunicaciones-san-fernando-3849745
@@ -1904,6 +1903,7 @@ practicaprofesionalti|intersystems
 practicaprofesionalti|ripley
 practicaprogramaciontecnologia|btgpactual
 practicareclutamientoseleccion|afphabitat
+practicareclutamientoseleccion|chiletrabajos
 practicariesgo|bancofalabella
 practicasell|falabella
 practicaserviciosucda|cencosud

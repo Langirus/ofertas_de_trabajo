@@ -1,8 +1,3 @@
-https://remoteOK.com/remote-jobs/remote-machine-learning-qa-engineer-derq-1132718
-https://remoteOK.com/remote-jobs/remote-mathematical-analyst-crossing-hurdles-1131858
-https://remoteOK.com/remote-jobs/remote-mid-level-devops-engineer-ci-cd-optimization-ubiminds-1130430
-https://remoteOK.com/remote-jobs/remote-operations-engineer-kuala-lumpur-xsolla-1131075
-https://remoteOK.com/remote-jobs/remote-product-data-analyst-big-health-1130055
 https://remoteOK.com/remote-jobs/remote-python-developer-kindgeek-1133592
 https://remoteOK.com/remote-jobs/remote-qa-engineer-mex-digital-fze-1130438
 https://remoteOK.com/remote-jobs/remote-sdet-intern-prophecy-1129977
@@ -232,6 +227,7 @@ https://www.chiletrabajos.cl/trabajo/analista-contable-3915158
 https://www.chiletrabajos.cl/trabajo/analista-contable-3928163
 https://www.chiletrabajos.cl/trabajo/analista-contable-3939456
 https://www.chiletrabajos.cl/trabajo/analista-contable-3943857
+https://www.chiletrabajos.cl/trabajo/analista-contable-3951601
 https://www.chiletrabajos.cl/trabajo/analista-contable-antofagasta-3947811
 https://www.chiletrabajos.cl/trabajo/analista-contable-colina-3838995
 https://www.chiletrabajos.cl/trabajo/analista-contable-empresa-industrial-3836158
@@ -330,6 +326,7 @@ https://www.chiletrabajos.cl/trabajo/asistente-administrativo-3896068
 https://www.chiletrabajos.cl/trabajo/asistente-administrativo-a-de-obra-3907131
 https://www.chiletrabajos.cl/trabajo/asistente-administrativo-a-y-de-coordinacion-3923978
 https://www.chiletrabajos.cl/trabajo/asistente-administrativo-a-y-de-proyectos-freelance-teletrabajo-3840060
+https://www.chiletrabajos.cl/trabajo/asistente-administrativo-area-de-operaciones-3951868
 https://www.chiletrabajos.cl/trabajo/asistente-administrativo-con-orientacion-atencion-al-cliente-3837081
 https://www.chiletrabajos.cl/trabajo/asistente-administrativo-en-adquisiciones-antofagasta-3834554
 https://www.chiletrabajos.cl/trabajo/asistente-administrativo-gestion-mercadopublico-providencia-3876316
@@ -345,6 +342,7 @@ https://www.chiletrabajos.cl/trabajo/asistente-de-credito-y-cobranzas-cerrillos-
 https://www.chiletrabajos.cl/trabajo/asistente-de-ejecutivo-de-importaciones-3870024
 https://www.chiletrabajos.cl/trabajo/asistente-de-ejecutivo-de-importaciones-3921600
 https://www.chiletrabajos.cl/trabajo/asistente-de-gerencia-3859566
+https://www.chiletrabajos.cl/trabajo/asistente-de-gerencia-3951842
 https://www.chiletrabajos.cl/trabajo/asistente-de-gerencia-en-maipu-3823321
 https://www.chiletrabajos.cl/trabajo/asistente-de-gerencia-general-3906379
 https://www.chiletrabajos.cl/trabajo/asistente-de-gestion-contractual-con-conocimientos-de-ia-3921004
@@ -968,6 +966,7 @@ https://www.getonbrd.com/jobs/ingeniero-a-desarrollo-y-calidad-nncc-agrosuper-ra
 https://www.getonbrd.com/jobs/ingeniero-a-devops-direccion-chilecompra-santiago-a4a3
 https://www.getonbrd.com/jobs/ingeniero-a-devops-plataforma-de-datos-aws-witi-santiago
 https://www.getonbrd.com/jobs/ingeniero-a-devops-postgresql-y-monitoreo-lisit-santiago
+https://www.getonbrd.com/jobs/ingeniero-a-junior-de-software-y-robotica-maquintel-robotic-services-santiago-ec48
 https://www.getonbrd.com/jobs/ingeniero-a-operacional-del2-agilistik-santiago
 https://www.getonbrd.com/jobs/ingeniero-a-operaciones-ti-dalca-s-a-santiago
 https://www.getonbrd.com/jobs/ingeniero-a-productos-digitales-agrosuper-rancagua
@@ -1575,6 +1574,7 @@ ingenierojuniorproyectos|idomconsultingengineeringarchitecture
 ingenierojuniorproyecto|ziyu
 ingenierojuniorreactremototrabajo|bairesdev
 ingenierojuniorredessantiagosistemas|portal
+ingenierojuniorroboticasoftware|na
 ingenierojuniorsistemas|axity
 ingenierojuniorsoftware|betterbites
 ingenierojuniorsoporteti|experis

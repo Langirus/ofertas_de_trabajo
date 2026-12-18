@@ -1,7 +1,3 @@
-https://remoteOK.com/remote-jobs/remote-junior-data-analyst-caterpillar-inc-1134008
-https://remoteOK.com/remote-jobs/remote-junior-data-analyst-haystack-1133663
-https://remoteOK.com/remote-jobs/remote-junior-data-engineer-satelligence-1129831
-https://remoteOK.com/remote-jobs/remote-junior-mid-full-stack-software-engineer-black-canyon-consulting-1131437
 https://remoteOK.com/remote-jobs/remote-machine-learning-engineer-radformation-1131082
 https://remoteOK.com/remote-jobs/remote-machine-learning-qa-engineer-derq-1132718
 https://remoteOK.com/remote-jobs/remote-mathematical-analyst-crossing-hurdles-1131858
@@ -358,6 +354,7 @@ https://www.chiletrabajos.cl/trabajo/asistente-de-hogar-casa-particular-puertas-
 https://www.chiletrabajos.cl/trabajo/asistente-de-marketing-3926400
 https://www.chiletrabajos.cl/trabajo/asistente-de-operaciones-con-licencia-clase-b-san-bernardo-3925250
 https://www.chiletrabajos.cl/trabajo/asistente-de-operaciones-santiago-3876652
+https://www.chiletrabajos.cl/trabajo/asistente-de-servicios-funerarios-3951557
 https://www.chiletrabajos.cl/trabajo/asistente-de-supervisor-de-seguridad-3868611
 https://www.chiletrabajos.cl/trabajo/asistente-de-tesoreria-3883873
 https://www.chiletrabajos.cl/trabajo/asistente-de-venta-part-time-mall-alto-las-condes-3858600
@@ -502,6 +499,7 @@ https://www.chiletrabajos.cl/trabajo/desarrollador-a-ia-junior-proyecto-3860304
 https://www.chiletrabajos.cl/trabajo/desarrollador-a-junior-full-stack-talagante-3881992
 https://www.chiletrabajos.cl/trabajo/desarrollador-a-web-3648516
 https://www.chiletrabajos.cl/trabajo/desarrollador-a-web-junior-req-500-3916852
+https://www.chiletrabajos.cl/trabajo/desarrollador-a-y-soporte-ti-junior-3951527
 https://www.chiletrabajos.cl/trabajo/desarrollador-aplicaciones-web-junior-1389638
 https://www.chiletrabajos.cl/trabajo/desarrollador-full-stack-junior-3823186
 https://www.chiletrabajos.cl/trabajo/desarrollador-fullstack-junior-3825764
@@ -778,6 +776,7 @@ https://www.chiletrabajos.cl/trabajo/tecnico-para-sistemas-de-incendio-junior-38
 https://www.chiletrabajos.cl/trabajo/tecnico-sec-calefont-honorarios-3857699
 https://www.chiletrabajos.cl/trabajo/tecnico-soporte-informatico-en-terreno-iv-region-ovalle-3839770
 https://www.chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-antofagasta-3901393
+https://www.chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-licencia-c-para-santiago-3950798
 https://www.chiletrabajos.cl/trabajo/tecnico-terreno-en-mantenimiento-3872412
 https://www.chiletrabajos.cl/trabajo/tecnico-terreno-mantencion-infraestructura-3940633
 https://www.chiletrabajos.cl/trabajo/tecnico-trainee-prevencion-de-riesgos-3843652
@@ -1809,6 +1808,7 @@ juniorsoporteti|softtek
 juniorterrenotramites|chiletrabajos
 labpathologyprogramtrainee|roche
 lampapracticati|arrimaq
+licenciasantiagotecnicotelecomunicaciones|chiletrabajos
 lidermediospagotecnico|indragroup
 lidermetropolitanaregionsoportetecnologicotorre|accenture
 lidernativereacttecnico|accenture

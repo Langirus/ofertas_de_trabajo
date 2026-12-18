@@ -1,5 +1,3 @@
-https://remoteOK.com/remote-jobs/remote-python-developer-kindgeek-1133592
-https://remoteOK.com/remote-jobs/remote-qa-engineer-mex-digital-fze-1130438
 https://remoteOK.com/remote-jobs/remote-sdet-intern-prophecy-1129977
 https://remoteOK.com/remote-jobs/remote-security-engineer-ii-canada-nerdwallet-1130860
 https://remoteOK.com/remote-jobs/remote-security-engineer-permitflow-1130241
@@ -1061,6 +1059,7 @@ https://www.getonbrd.com/jobs/site-reliability-engineer-jr-grupo-mariposa-remote
 https://www.getonbrd.com/jobs/site-reliability-engineer-sre-bc-tecnologia-remote
 https://www.getonbrd.com/jobs/site-reliability-engineer-sre-secretaria-de-gobierno-digital-santiago
 https://www.getonbrd.com/jobs/snowflake-data-engineer-crest-it-resources-llc-remote
+https://www.getonbrd.com/jobs/software-developer-trainee-suncast-santiago
 https://www.getonbrd.com/jobs/software-development-engineer-healthatom-remote-ab9e
 https://www.getonbrd.com/jobs/software-development-engineer-healthatom-remote-d014
 https://www.getonbrd.com/jobs/software-engineer-carvuk-santiago-154f
@@ -1774,6 +1773,7 @@ jrrecruiterremoteservicesshared|hudsonrpo
 jumbomarketingpracticaprofesionalsupermercados|cencosud
 juniordataengineer|remoteok
 juniorkamsantiago|portal
+juniorlicenciamaternalreemplazosoporteti|computrabajo
 juniorliderproyectosantiagoti|portal
 juniorlogisticotecnico|computrabajo
 juniormetropolitanaregionsantiagosantiagotrabajos|portal

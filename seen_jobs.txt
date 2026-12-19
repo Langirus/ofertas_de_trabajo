@@ -1,5 +1,3 @@
-https://remoteOK.com/remote-jobs/remote-software-engineer-identity-access-management-zip-1129488
-https://remoteOK.com/remote-jobs/remote-software-engineer-identity-access-patreon-1131240
 https://remoteOK.com/remote-jobs/remote-software-engineer-intern-anduril-industries-1129984
 https://remoteOK.com/remote-jobs/remote-software-engineer-itd-tech-1130403
 https://remoteOK.com/remote-jobs/remote-software-engineer-new-grad-production-infrastructure-palantir-technologies-1130763
@@ -764,6 +762,7 @@ https://www.chiletrabajos.cl/trabajo/tecnico-para-sistemas-de-incendio-junior-38
 https://www.chiletrabajos.cl/trabajo/tecnico-sec-calefont-honorarios-3857699
 https://www.chiletrabajos.cl/trabajo/tecnico-soporte-informatico-en-terreno-iv-region-ovalle-3839770
 https://www.chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-antofagasta-3901393
+https://www.chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-con-residencia-en-valdivia-3950800
 https://www.chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-con-residencia-osorno-3950799
 https://www.chiletrabajos.cl/trabajo/tecnico-telecomunicaciones-licencia-c-para-santiago-3950798
 https://www.chiletrabajos.cl/trabajo/tecnico-terreno-en-mantenimiento-3872412
@@ -1943,6 +1942,7 @@ regiontecnicotraineevendedor|chiletrabajos
 remotosoftwaresoportetecnicowms|mecalux
 remotosoportetecnico|inetum
 representantesoportetecnicoterreno|toshibaglobalcommercesolutions
+residenciatecnicotelecomunicacionesvaldivia|chiletrabajos
 s3ds3dsoportesupport|bechtelcorporation
 salessupporttrainee|siemensenergy
 salestrainee|cheaf

@@ -1,5 +1,3 @@
-https://remoteOK.com/remote-jobs/remote-software-engineer-intern-anduril-industries-1129984
-https://remoteOK.com/remote-jobs/remote-software-engineer-itd-tech-1130403
 https://remoteOK.com/remote-jobs/remote-software-engineer-new-grad-production-infrastructure-palantir-technologies-1130763
 https://remoteOK.com/remote-jobs/remote-software-engineer-platform-benchling-1131626
 https://remoteOK.com/remote-jobs/remote-solutions-engineer-lumana-1130096
@@ -112,8 +110,10 @@ https://weworkremotely.com/remote-jobs/reddit-analytics-engineer
 https://weworkremotely.com/remote-jobs/reddit-backend-engineer-iam
 https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads
 https://weworkremotely.com/remote-jobs/reveleer-full-stack-ai-engineer
+https://weworkremotely.com/remote-jobs/ritual-frontend-engineer
 https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting
 https://weworkremotely.com/remote-jobs/sigma-software-data-engineer-interior-design
+https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible
 https://weworkremotely.com/remote-jobs/solar-secure-solutions-web-development-intern
 https://weworkremotely.com/remote-jobs/speechify-software-engineer-ios-core-product
 https://weworkremotely.com/remote-jobs/sprypoint-devops-engineer-iii-transformation-focus

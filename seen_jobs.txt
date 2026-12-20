@@ -1,6 +1,3 @@
-https://remoteOK.com/remote-jobs/remote-software-engineer-new-grad-production-infrastructure-palantir-technologies-1130763
-https://remoteOK.com/remote-jobs/remote-software-engineer-platform-benchling-1131626
-https://remoteOK.com/remote-jobs/remote-solutions-engineer-lumana-1130096
 https://remoteOK.com/remote-jobs/remote-system-software-engineer-hewlett-packard-enterprise-1134102
 https://sv.linkedin.com/jobs/view/ai-automation-engineer-remote-san-salvador-at-blacksmith-agency-4478335501
 https://sv.linkedin.com/jobs/view/ai-engineer-remote-santa-ana-at-blacksmith-agency-4483383831
@@ -79,6 +76,7 @@ https://weworkremotely.com/remote-jobs/expel-managed-siem-detection-engineer
 https://weworkremotely.com/remote-jobs/fairgambling-blockchain-engineer-researcher
 https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii
 https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-knowledge-graph
+https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-ruby-ai-engineering-ai-catalog
 https://weworkremotely.com/remote-jobs/glean-application-security-engineer
 https://weworkremotely.com/remote-jobs/hex-technologies-cloud-security-engineer
 https://weworkremotely.com/remote-jobs/highlevel-product-solution-engineer-mobile-app
@@ -99,6 +97,7 @@ https://weworkremotely.com/remote-jobs/lmg-staffing-solutions-ai-assisted-softwa
 https://weworkremotely.com/remote-jobs/maptiler-location-services-engineer-maps-platform-remote-in-europe
 https://weworkremotely.com/remote-jobs/mind-friend-pro-website-admin-design-internship
 https://weworkremotely.com/remote-jobs/mobena-frontend-engineer
+https://weworkremotely.com/remote-jobs/oddball-integration-engineer
 https://weworkremotely.com/remote-jobs/offerup-software-development-engineer-ii-remote-colombia
 https://weworkremotely.com/remote-jobs/openx-intern-marketing-design
 https://weworkremotely.com/remote-jobs/patrianna-devops-engineer
@@ -111,6 +110,7 @@ https://weworkremotely.com/remote-jobs/reddit-backend-engineer-iam
 https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads
 https://weworkremotely.com/remote-jobs/reveleer-full-stack-ai-engineer
 https://weworkremotely.com/remote-jobs/ritual-frontend-engineer
+https://weworkremotely.com/remote-jobs/ritual-machine-learning-engineer
 https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting
 https://weworkremotely.com/remote-jobs/sigma-software-data-engineer-interior-design
 https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible

@@ -1,7 +1,3 @@
-https://uy.linkedin.com/jobs/view/ai-engineer-%F0%9F%92%BB-us-saas-startup-%F0%9F%9A%80%F0%9F%87%BA%F0%9F%87%B8-remote-at-atomic-remote-jobs-4443763390
-https://uy.linkedin.com/jobs/view/ai-engineer-remote-work-at-bairesdev-4457602764
-https://uy.linkedin.com/jobs/view/ai-integration-engineer-remote-salto-at-blacksmith-agency-4485699998
-https://uy.linkedin.com/jobs/view/ai-machine-learning-engineer-remote-latin-america-at-fullstack-4371021530
 https://uy.linkedin.com/jobs/view/ai-software-engineer-remote-punta-del-este-at-blacksmith-agency-4484217679
 https://uy.linkedin.com/jobs/view/azure-data-engineer-remote-latin-america-at-bluelight-4418464464
 https://uy.linkedin.com/jobs/view/elixir-backend-engineer-remote-latin-america-at-fullstack-4447549515
@@ -104,6 +100,7 @@ https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads
 https://weworkremotely.com/remote-jobs/reveleer-full-stack-ai-engineer
 https://weworkremotely.com/remote-jobs/ritual-frontend-engineer
 https://weworkremotely.com/remote-jobs/ritual-machine-learning-engineer
+https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern
 https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting
 https://weworkremotely.com/remote-jobs/sigma-software-data-engineer-interior-design
 https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible
@@ -128,6 +125,7 @@ https://weworkremotely.com/remote-jobs/tether-ai-research-engineer
 https://weworkremotely.com/remote-jobs/toptal-ai-engineer-agentic-systems
 https://weworkremotely.com/remote-jobs/toptal-ai-ml-engineer-for-an-ai-driven-e-commerce-platform
 https://weworkremotely.com/remote-jobs/toptal-applied-ai-engineers-for-telecommunications-company
+https://weworkremotely.com/remote-jobs/twilio-devops-engineer-observability
 https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer
 https://weworkremotely.com/remote-jobs/unqork-intern-web-application-penetration-tester
 https://weworkremotely.com/remote-jobs/upgrade-ai-experience-engineer-conversational-ai
@@ -363,6 +361,7 @@ https://www.chiletrabajos.cl/trabajo/auditor-interno-3882096
 https://www.chiletrabajos.cl/trabajo/auxiliar-aseo-30-horas-colegio-maipu-3722398
 https://www.chiletrabajos.cl/trabajo/auxiliar-aseo-comuna-pudahuel-3824978
 https://www.chiletrabajos.cl/trabajo/auxiliar-aseo-jardin-infantil-las-condes-3892658
+https://www.chiletrabajos.cl/trabajo/auxiliar-aseo-mujer-turno-corto-comuna-quilicura-3953341
 https://www.chiletrabajos.cl/trabajo/auxiliar-aseo-part-time-residencia-lactantes-y-preescolares-illapel-disponibili-3864889
 https://www.chiletrabajos.cl/trabajo/auxiliar-aseo-varon-part-time-colegio-maipu-3722398
 https://www.chiletrabajos.cl/trabajo/auxiliar-asero-turno-corto-quilicura-3904848
@@ -551,6 +550,7 @@ https://www.chiletrabajos.cl/trabajo/ingeniero-de-mantenimiento-industria-de-ali
 https://www.chiletrabajos.cl/trabajo/ingeniero-de-operaciones-junior-3887158
 https://www.chiletrabajos.cl/trabajo/ingeniero-de-preventa-3865825
 https://www.chiletrabajos.cl/trabajo/ingeniero-de-preventa-foco-sistemas-de-incendio-3931369
+https://www.chiletrabajos.cl/trabajo/ingeniero-de-preventa-foco-sistemas-de-incendio-3951209
 https://www.chiletrabajos.cl/trabajo/ingeniero-de-procesos-consultor-de-procesos-3882000
 https://www.chiletrabajos.cl/trabajo/ingeniero-de-proyectos-de-innovacion-y-desarrollo-pudahuel-3847717
 https://www.chiletrabajos.cl/trabajo/ingeniero-de-proyectos-en-automatizacion-3900600

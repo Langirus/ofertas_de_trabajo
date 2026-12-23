@@ -1,4 +1,3 @@
-https://uy.linkedin.com/jobs/view/php-software-engineer-remote-latin-america-at-fullstack-4383772759
 https://uy.linkedin.com/jobs/view/python-ai-engineer-remote-work-at-bairesdev-4461675293
 https://uy.linkedin.com/jobs/view/python-django-software-engineer-remote-latin-america-at-fullstack-4408678959
 https://uy.linkedin.com/jobs/view/python-engineer-remote-latin-america-at-fullstack-4421236881
@@ -1432,6 +1431,7 @@ iapracticante|ionixsolucionesdigitales
 implementacioningenieroproyecto|na
 implementacionsoporte|evalearning
 implementacionsoporte|owlteamsolutions
+implementadoringenierosolucionestecnologicas|sercomed
 importanteindustriamantenimientoreferentetecnico|secretariadeextensinuniversitariautnfrc
 impresorasmultimarcasoportetecnico|chiletrabajos
 incendiojuniorsistemastecnico|chiletrabajos

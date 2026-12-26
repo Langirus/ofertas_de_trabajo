@@ -1,5 +1,3 @@
-https://ve.linkedin.com/jobs/view/machine-learning-engineer-remote-work-at-bairesdev-4455687881
-https://weworkremotely.com/remote-jobs/affirm-analytics-engineer-ii-full-stack-revenue-analytics
 https://weworkremotely.com/remote-jobs/ahu-technologies-data-analyst-curam
 https://weworkremotely.com/remote-jobs/ahu-technologies-sdet-automated-qa-engineer-seattle-wa
 https://weworkremotely.com/remote-jobs/airbnb-machine-learning-engineer-assistance-engineering
@@ -70,6 +68,7 @@ https://weworkremotely.com/remote-jobs/oddball-qa-test-engineer
 https://weworkremotely.com/remote-jobs/offerup-software-development-engineer-ii-remote-colombia
 https://weworkremotely.com/remote-jobs/openx-intern-marketing-design
 https://weworkremotely.com/remote-jobs/patrianna-devops-engineer
+https://weworkremotely.com/remote-jobs/pinterest-software-engineer-ii-epd-ads
 https://weworkremotely.com/remote-jobs/pipe17-growth-marketing-engineer
 https://weworkremotely.com/remote-jobs/planetscale-software-engineer-planetscale-postgres
 https://weworkremotely.com/remote-jobs/pos-full-stack-javascript-engineer-remote-latam-or-europe
@@ -84,6 +83,7 @@ https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern
 https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer
 https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting
 https://weworkremotely.com/remote-jobs/sigma-software-data-engineer-interior-design
+https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible
 https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible
 https://weworkremotely.com/remote-jobs/solar-secure-solutions-web-development-intern
 https://weworkremotely.com/remote-jobs/speechify-software-engineer-ios-core-product

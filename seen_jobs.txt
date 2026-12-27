@@ -1,5 +1,3 @@
-https://weworkremotely.com/remote-jobs/ahu-technologies-data-analyst-curam
-https://weworkremotely.com/remote-jobs/ahu-technologies-sdet-automated-qa-engineer-seattle-wa
 https://weworkremotely.com/remote-jobs/airbnb-machine-learning-engineer-assistance-engineering
 https://weworkremotely.com/remote-jobs/airbnb-operations-engineer-biztech
 https://weworkremotely.com/remote-jobs/aliqan-technologies-site-reliability-engineer
@@ -43,6 +41,7 @@ https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii
 https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-knowledge-graph
 https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-ruby-ai-engineering-ai-catalog
 https://weworkremotely.com/remote-jobs/glean-application-security-engineer
+https://weworkremotely.com/remote-jobs/glean-platform-security-engineer
 https://weworkremotely.com/remote-jobs/hex-technologies-cloud-security-engineer
 https://weworkremotely.com/remote-jobs/highlevel-product-solution-engineer-mobile-app
 https://weworkremotely.com/remote-jobs/highlevel-product-solutions-engineer-creator-platform
@@ -108,6 +107,7 @@ https://weworkremotely.com/remote-jobs/toptal-ai-ml-engineer-for-an-ai-driven-e-
 https://weworkremotely.com/remote-jobs/toptal-applied-ai-engineers-for-telecommunications-company
 https://weworkremotely.com/remote-jobs/twilio-devops-engineer-observability
 https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer
+https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3
 https://weworkremotely.com/remote-jobs/unqork-intern-web-application-penetration-tester
 https://weworkremotely.com/remote-jobs/upgrade-ai-experience-engineer-conversational-ai
 https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans

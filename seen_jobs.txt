@@ -1,4 +1,3 @@
-https://weworkremotely.com/remote-jobs/airbnb-machine-learning-engineer-assistance-engineering
 https://weworkremotely.com/remote-jobs/airbnb-operations-engineer-biztech
 https://weworkremotely.com/remote-jobs/aliqan-technologies-site-reliability-engineer
 https://weworkremotely.com/remote-jobs/american-society-of-anesthesiologists-summer-intern-quality-health-policy-economics-remote
@@ -11,6 +10,7 @@ https://weworkremotely.com/remote-jobs/azumo-java-engineer-latin-america
 https://weworkremotely.com/remote-jobs/backblaze-external-website-solutions-engineer
 https://weworkremotely.com/remote-jobs/beyondtrust-site-reliability-engineer
 https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer
+https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer
 https://weworkremotely.com/remote-jobs/binance-devops-engineer-futures
 https://weworkremotely.com/remote-jobs/bondex-fullstack-web3-engineer-solidity-rust-typescript
 https://weworkremotely.com/remote-jobs/bybit-animator-intern

@@ -1,5 +1,3 @@
-https://weworkremotely.com/remote-jobs/american-society-of-anesthesiologists-summer-intern-quality-health-policy-economics-remote
-https://weworkremotely.com/remote-jobs/appetiser-junior-full-stack-developer-laravel-and-vuejs
 https://weworkremotely.com/remote-jobs/armada-ai-factory-customer-engineer
 https://weworkremotely.com/remote-jobs/askable-software-engineer-ai-coding-tasks-contract
 https://weworkremotely.com/remote-jobs/azumo-data-engineer-databricks-aws-gaming-liveops-latin-america
@@ -244,6 +242,7 @@ https://www.chiletrabajos.cl/trabajo/analista-de-tesoreria-3861314
 https://www.chiletrabajos.cl/trabajo/analista-de-tesoreria-3869751
 https://www.chiletrabajos.cl/trabajo/analista-de-tesoreria-3881998
 https://www.chiletrabajos.cl/trabajo/analista-de-tesoreria-3883605
+https://www.chiletrabajos.cl/trabajo/analista-de-tesoreria-3956182
 https://www.chiletrabajos.cl/trabajo/analista-de-ti-junior-providencia-3935878
 https://www.chiletrabajos.cl/trabajo/analista-desarrollador-junior-de-automatizacion-3816582
 https://www.chiletrabajos.cl/trabajo/analista-desarrollador-net-junior-4-meses-3894768
@@ -700,6 +699,7 @@ https://www.chiletrabajos.cl/trabajo/tecnico-electrico-telecomunicaciones-387554
 https://www.chiletrabajos.cl/trabajo/tecnico-electronico-instrumentista-3877346
 https://www.chiletrabajos.cl/trabajo/tecnico-electronico-instrumentista-faena-minera-turno-7x7-3882385
 https://www.chiletrabajos.cl/trabajo/tecnico-electronico-instrumentista-junior-3788186
+https://www.chiletrabajos.cl/trabajo/tecnico-en-administracion-de-neumaticos-3955561
 https://www.chiletrabajos.cl/trabajo/tecnico-en-aire-acondicionado-3319704
 https://www.chiletrabajos.cl/trabajo/tecnico-en-aire-acondicionado-oferta-laboral-3940611
 https://www.chiletrabajos.cl/trabajo/tecnico-en-automatizacion-electronico-o-similar-3549704

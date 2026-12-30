@@ -1,4 +1,3 @@
-https://weworkremotely.com/remote-jobs/backblaze-external-website-solutions-engineer
 https://weworkremotely.com/remote-jobs/beyondtrust-site-reliability-engineer
 https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer
 https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer
@@ -901,6 +900,7 @@ https://www.getonbrd.com/jobs/developer-portugues-espanol-magnar-remote
 https://www.getonbrd.com/jobs/devops-engineer-e-commerce-interfell-remote
 https://www.getonbrd.com/jobs/devops-engineer-full-stack-developer-informat-s-a-santiago
 https://www.getonbrd.com/jobs/devops-engineer-gcp-xintec-santiago
+https://www.getonbrd.com/jobs/devops-engineer-grupo-mariposa-remote-66af
 https://www.getonbrd.com/jobs/devops-engineer-improving-remote-95dc
 https://www.getonbrd.com/jobs/devops-engineer-zerviz-technologies-santiago
 https://www.getonbrd.com/jobs/devops-mlops-engineer-cloud-sre-sidis-ai-remote

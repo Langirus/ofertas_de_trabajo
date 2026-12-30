@@ -1,9 +1,3 @@
-https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer
-https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer
-https://weworkremotely.com/remote-jobs/binance-devops-engineer-futures
-https://weworkremotely.com/remote-jobs/bondex-fullstack-web3-engineer-solidity-rust-typescript
-https://weworkremotely.com/remote-jobs/bybit-animator-intern
-https://weworkremotely.com/remote-jobs/charisma-tec-junior-devops-engineer-ci-cd-developer-tooling-remote-m-f-d
 https://weworkremotely.com/remote-jobs/chief-rebel-full-stack-engineer-ai-forward
 https://weworkremotely.com/remote-jobs/ci-t-27408-data-product-analyst
 https://weworkremotely.com/remote-jobs/clickhouse-ai-product-engineer-clickstack
@@ -326,6 +320,7 @@ https://www.chiletrabajos.cl/trabajo/asistente-lavador-de-vehiculos-con-licencia
 https://www.chiletrabajos.cl/trabajo/asistente-logistica-3784929
 https://www.chiletrabajos.cl/trabajo/asistente-multifuncional-de-local-y-mantencion-santiago-3931992
 https://www.chiletrabajos.cl/trabajo/asistente-operaciones-automatismos-lau-3850706
+https://www.chiletrabajos.cl/trabajo/asistente-personal-y-administrativo-part-time-nunoa-santiago-3957108
 https://www.chiletrabajos.cl/trabajo/ato-soporte-equipos-de-izaje-moviles-y-estacionados-3935736
 https://www.chiletrabajos.cl/trabajo/ato-soporte-spci-minera-los-pelambres-3935793
 https://www.chiletrabajos.cl/trabajo/ato-soporte-suministro-electrico-minera-los-pelambres-3935815
@@ -643,6 +638,7 @@ https://www.chiletrabajos.cl/trabajo/sap-gr-consultor-analista-de-negocios-38518
 https://www.chiletrabajos.cl/trabajo/se-busca-chofer-asistente-personal-seguridad-vina-del-mar-3915959
 https://www.chiletrabajos.cl/trabajo/se-busca-junior-administrativo-en-comuna-de-las-condes-3864030
 https://www.chiletrabajos.cl/trabajo/se-busca-tecnico-a-monitoreo-de-condiciones-para-faena-minera-3886104
+https://www.chiletrabajos.cl/trabajo/se-necesita-ayudante-de-servicios-tecnicos-de-persianas-exteriores-3957186
 https://www.chiletrabajos.cl/trabajo/se-requiere-auxiliar-de-aseo-part-time-calama-3945422
 https://www.chiletrabajos.cl/trabajo/se-solicita-tens-o-auxiliar-para-cuidado-en-hogar-de-adultos-mayores-3652896
 https://www.chiletrabajos.cl/trabajo/senorita-procuradora-o-asistente-juridico-3875474
@@ -729,6 +725,7 @@ https://www.chiletrabajos.cl/trabajo/tecnico-ingeniero-en-electricidad-para-vent
 https://www.chiletrabajos.cl/trabajo/tecnico-ingeniero-servicio-3891889
 https://www.chiletrabajos.cl/trabajo/tecnico-instalador-aire-acondicionado-junior-3913560
 https://www.chiletrabajos.cl/trabajo/tecnico-instalador-de-cctv-y-redes-santiago-inicio-inmediato-3954003
+https://www.chiletrabajos.cl/trabajo/tecnico-instalador-de-telecomunicaciones-con-y-sin-experiencia-renta-asegurada-3951738
 https://www.chiletrabajos.cl/trabajo/tecnico-instalador-seguridad-electronica-3850329
 https://www.chiletrabajos.cl/trabajo/tecnico-mantencion-santiago-3105595
 https://www.chiletrabajos.cl/trabajo/tecnico-mantenedor-en-climatizacion-aire-acondicionado-3509324
@@ -1205,6 +1202,7 @@ https://www.linkedin.com/jobs/view/junior-javascript-developer-remote-work-at-in
 https://www.linkedin.com/jobs/view/junior-javascript-developer-remote-work-at-indi-staffing-services-4449638469
 https://www.linkedin.com/jobs/view/junior-machine-learning-engineer-remote-work-at-bairesdev-4451913797
 https://www.linkedin.com/jobs/view/junior-midlevel-node-developer-remote-at-indi-staffing-services-4505954309
+https://www.linkedin.com/jobs/view/junior-midlevel-node-developer-remote-at-indi-staffing-services-4507382502
 https://www.linkedin.com/jobs/view/junior-python-developer-remote-work-at-indi-staffing-services-4443942301
 https://www.linkedin.com/jobs/view/junior-python-developer-remote-work-at-indi-staffing-services-4446593625
 https://www.linkedin.com/jobs/view/junior-python-developer-remote-work-at-indi-staffing-services-4452396881
@@ -1425,6 +1423,7 @@ impresorasmultimarcasoportetecnico|chiletrabajos
 incendiojuniorsistemastecnico|chiletrabajos
 incidentesingenieroti|ita
 incomarketingpractica|essity
+industriaingenierominerariesgos|manpowerbusinessprofessionals
 industrialesingenieroprevencionproyectosriesgos|inprint
 industrialingenierosimplifica|pisafarmacutica
 industrialingeniero|chiletrabajos
@@ -1716,6 +1715,7 @@ inlcusionjrlaboralremotosoporteti|ferrostaalc
 innovacionpractica|gmfinancial
 instalacionessoportestecnico|rpgingenieraaudiovisual
 instalacionessoportetecnico|chiletrabajos
+instaladortecnicotelecomunicaciones|chiletrabajos
 instrumentacionsoportetecnicotrainee|clonsaingeniera
 integracionnegociopracticanteproyectosservicios|banchileinversiones
 integracionpruebassistemastecnico|tecnologasipinfokrause

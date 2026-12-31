@@ -1,8 +1,3 @@
-https://weworkremotely.com/remote-jobs/ci-t-27408-data-product-analyst
-https://weworkremotely.com/remote-jobs/clickhouse-ai-product-engineer-clickstack
-https://weworkremotely.com/remote-jobs/clickhouse-ai-product-engineer-clickstack-1
-https://weworkremotely.com/remote-jobs/clo-virtual-fashion-devops-engineer
-https://weworkremotely.com/remote-jobs/codesignal-software-engineer-business-experience-1
 https://weworkremotely.com/remote-jobs/coinbase-analytics-engineer-gfco-analytics
 https://weworkremotely.com/remote-jobs/coinbase-compliance-international-investigations-associate
 https://weworkremotely.com/remote-jobs/coinbase-international-expansion-operations-associate
@@ -68,6 +63,7 @@ https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting
 https://weworkremotely.com/remote-jobs/sigma-software-data-engineer-interior-design
 https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible
 https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible
+https://weworkremotely.com/remote-jobs/snowflake-rvp-solution-engineering-southwest
 https://weworkremotely.com/remote-jobs/solar-secure-solutions-web-development-intern
 https://weworkremotely.com/remote-jobs/speechify-software-engineer-ios-core-product
 https://weworkremotely.com/remote-jobs/sprypoint-devops-engineer-iii-transformation-focus
@@ -91,6 +87,7 @@ https://weworkremotely.com/remote-jobs/toptal-ai-ml-engineer-for-an-ai-driven-e-
 https://weworkremotely.com/remote-jobs/toptal-applied-ai-engineers-for-telecommunications-company
 https://weworkremotely.com/remote-jobs/twilio-devops-engineer-observability
 https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer
+https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-4
 https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3
 https://weworkremotely.com/remote-jobs/unqork-intern-web-application-penetration-tester
 https://weworkremotely.com/remote-jobs/upgrade-ai-experience-engineer-conversational-ai
@@ -175,6 +172,7 @@ https://www.chiletrabajos.cl/trabajo/analista-contable-3928163
 https://www.chiletrabajos.cl/trabajo/analista-contable-3939456
 https://www.chiletrabajos.cl/trabajo/analista-contable-3943857
 https://www.chiletrabajos.cl/trabajo/analista-contable-3951601
+https://www.chiletrabajos.cl/trabajo/analista-contable-3957725
 https://www.chiletrabajos.cl/trabajo/analista-contable-antofagasta-3947811
 https://www.chiletrabajos.cl/trabajo/analista-contable-colina-3838995
 https://www.chiletrabajos.cl/trabajo/analista-contable-empresa-industrial-3836158
@@ -522,6 +520,7 @@ https://www.chiletrabajos.cl/trabajo/ingeniero-de-preventa-3865825
 https://www.chiletrabajos.cl/trabajo/ingeniero-de-preventa-foco-sistemas-de-incendio-3931369
 https://www.chiletrabajos.cl/trabajo/ingeniero-de-preventa-foco-sistemas-de-incendio-3951209
 https://www.chiletrabajos.cl/trabajo/ingeniero-de-procesos-consultor-de-procesos-3882000
+https://www.chiletrabajos.cl/trabajo/ingeniero-de-producto-y-presupuestos-3866296
 https://www.chiletrabajos.cl/trabajo/ingeniero-de-proyectos-de-innovacion-y-desarrollo-pudahuel-3847717
 https://www.chiletrabajos.cl/trabajo/ingeniero-de-proyectos-en-automatizacion-3900600
 https://www.chiletrabajos.cl/trabajo/ingeniero-de-proyectos-ing-mec-quim-afin-3927509
@@ -1608,6 +1607,7 @@ ingenieroplataforma|proyectum
 ingenieropostpreprocesosreemplazotransformacion|bancobci
 ingenieropracticaprofesionaltecnico|chiletrabajos
 ingenieropracticas|kadevstudio
+ingenieropresupuestosproducto|chiletrabajos
 ingenieroprevencionproyectosriesgos|chiletrabajos
 ingenieroprevencionriesgosrysfasns|cydingeniera
 ingenieroprevencionriesgosturno|chiletrabajos

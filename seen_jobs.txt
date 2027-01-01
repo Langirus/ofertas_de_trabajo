@@ -1,5 +1,3 @@
-https://weworkremotely.com/remote-jobs/createit-s-c-borkowski-bartosz-fredrych-aleksander-devops-engineer
-https://weworkremotely.com/remote-jobs/current-freelance-marketo-email-engineer
 https://weworkremotely.com/remote-jobs/custom-mechanical-solutions-quality-and-reliability-engineer
 https://weworkremotely.com/remote-jobs/descript-software-engineer-product
 https://weworkremotely.com/remote-jobs/direct-sourcing-solutions-devops-engineer
@@ -55,11 +53,13 @@ https://weworkremotely.com/remote-jobs/ritual-frontend-engineer
 https://weworkremotely.com/remote-jobs/ritual-machine-learning-engineer
 https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern
 https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer
+https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer
 https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting
 https://weworkremotely.com/remote-jobs/sigma-software-data-engineer-interior-design
 https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible
 https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible
 https://weworkremotely.com/remote-jobs/snowflake-rvp-solution-engineering-southwest
+https://weworkremotely.com/remote-jobs/snowflake-solution-engineer
 https://weworkremotely.com/remote-jobs/solar-secure-solutions-web-development-intern
 https://weworkremotely.com/remote-jobs/speechify-software-engineer-ios-core-product
 https://weworkremotely.com/remote-jobs/sprypoint-devops-engineer-iii-transformation-focus

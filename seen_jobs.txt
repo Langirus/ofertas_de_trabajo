@@ -1,6 +1,3 @@
-https://weworkremotely.com/remote-jobs/coinbase-international-expansion-operations-associate
-https://weworkremotely.com/remote-jobs/comparis-ch-backend-engineer-80-100-f-m-x
-https://weworkremotely.com/remote-jobs/confidential-devops-engineer
 https://weworkremotely.com/remote-jobs/createit-s-c-borkowski-bartosz-fredrych-aleksander-devops-engineer
 https://weworkremotely.com/remote-jobs/current-freelance-marketo-email-engineer
 https://weworkremotely.com/remote-jobs/custom-mechanical-solutions-quality-and-reliability-engineer
@@ -52,6 +49,7 @@ https://weworkremotely.com/remote-jobs/rackspace-azure-devops-engineer-ii-iii
 https://weworkremotely.com/remote-jobs/reddit-analytics-engineer
 https://weworkremotely.com/remote-jobs/reddit-backend-engineer-iam
 https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads
+https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals
 https://weworkremotely.com/remote-jobs/reveleer-full-stack-ai-engineer
 https://weworkremotely.com/remote-jobs/ritual-frontend-engineer
 https://weworkremotely.com/remote-jobs/ritual-machine-learning-engineer
@@ -75,6 +73,7 @@ https://weworkremotely.com/remote-jobs/stripe-backend-engineer-developer-end-use
 https://weworkremotely.com/remote-jobs/stripe-credit-risk-analyst-commercial-underwriter-west-coast
 https://weworkremotely.com/remote-jobs/stripe-credit-risk-analyst-north-american-underwriter
 https://weworkremotely.com/remote-jobs/stripe-fullstack-engineer-privy
+https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago
 https://weworkremotely.com/remote-jobs/systabuild-software-group-junior-devops-engineer-m-w-d
 https://weworkremotely.com/remote-jobs/tailscale-analytics-engineer-data
 https://weworkremotely.com/remote-jobs/tenchi-security-devops-engineer
@@ -147,6 +146,7 @@ https://www.chiletrabajos.cl/trabajo/administrador-de-sistemas-junior-contrato-i
 https://www.chiletrabajos.cl/trabajo/administrador-de-sistemas-ti-junior-aws-contrato-indefinido-3830448
 https://www.chiletrabajos.cl/trabajo/administrador-de-sistemas-ti-junior-contrato-indefinido-3829326
 https://www.chiletrabajos.cl/trabajo/administrativo-soporte-gestion-3929332
+https://www.chiletrabajos.cl/trabajo/ai-prompt-engineer-inteligencia-artificial-generativa-3955513
 https://www.chiletrabajos.cl/trabajo/alumno-a-en-practica-o-trainee-marketing-digital-y-redes-sociales-3857208
 https://www.chiletrabajos.cl/trabajo/alumno-en-practica-de-gastronomia-3842008
 https://www.chiletrabajos.cl/trabajo/analista-a-de-gestion-de-talento-zona-norte-de-santiago-3864143

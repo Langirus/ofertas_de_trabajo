@@ -1,4 +1,3 @@
-https://weworkremotely.com/remote-jobs/direct-sourcing-solutions-devops-engineer
 https://weworkremotely.com/remote-jobs/doximity-data-analyst-reporting-partnerships
 https://weworkremotely.com/remote-jobs/dremio-software-engineer-developer-experience
 https://weworkremotely.com/remote-jobs/dremio-software-engineer-query-execution
@@ -53,6 +52,7 @@ https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern
 https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer
 https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer
 https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting
+https://weworkremotely.com/remote-jobs/shadow-objects-enterprise-tier-2-service-ops-data-analyst
 https://weworkremotely.com/remote-jobs/sigma-software-data-engineer-interior-design
 https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible
 https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible
